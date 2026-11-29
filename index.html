@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MK Web House | Professional Website Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9ff;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101936;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #65d6ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #65d6ff;
+        }
+
+        .hero {
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+            background: linear-gradient(135deg, #101936, #42318a, #176b91);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            color: #65d6ff;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #65d6ff;
+            color: #101936;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: #101936;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .services {
+            background: #edf2ff;
+        }
+
+        .service-container {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .service-card h3 {
+            color: #42318a;
+            margin-bottom: 10px;
+        }
+
+        .why-us {
+            background: white;
+        }
+
+        .contact {
+            background: #101936;
+            color: white;
+        }
+
+        .contact h2 {
+            color: #65d6ff;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        .contact .btn {
+            margin: 12px;
+        }
+
+        footer {
+            background: #080f24;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero h2 {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>MK Web House</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <h1>Welcome to MK Web House</h1>
+
+        <h2>Your Vision, Our Creativity</h2>
+
+        <p>
+            I am a Professional Website Developer.
+            I create modern, attractive, and responsive
+            websites according to my clients' needs
+            and requirements at reasonable prices.
+        </p>
+
+        <a href="#services" class="btn">
+            Explore Our Services
+        </a>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Welcome to MK Web House!
+            I am passionate about creating beautiful
+            and professional websites that help
+            individuals and businesses grow online.
+
+            I believe in quality work, creative design,
+            customer satisfaction, and affordable
+            web development solutions.
+        </p>
+
+    </section>
+
+    <section class="services" id="services">
+
+        <h2>My Services</h2>
+
+        <p>Professional website solutions for your business.</p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Business Websites</h3>
+                <p>
+                    Professional websites to present
+                    your business online.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Portfolio Websites</h3>
+                <p>
+                    Attractive personal portfolios
+                    to showcase your skills and work.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>E-commerce Websites</h3>
+                <p>
+                    Online shopping websites to
+                    display and sell your products.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Website Redesign</h3>
+                <p>
+                    Modern and responsive designs
+                    to improve existing websites.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="why-us">
+
+        <h2>Why Choose MK Web House?</h2>
+
+        <p>
+            ✓ Creative and Modern Designs
+            <br>
+            ✓ Affordable Pricing
+            <br>
+            ✓ Responsive and Mobile-Friendly Websites
+            <br>
+            ✓ Quality Work
+            <br>
+            ✓ Client Satisfaction
+        </p>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Let's Work Together!</h2>
+
+        <p>
+            Have a project in mind?
+            Contact me today and let's create
+            something amazing together.
+        </p>
+
+        <p>Phone: +92 333 1455753</p>
+
+        <a href="https://wa.me/923331455753"
+           class="btn" target="_blank"
+           rel="noopener noreferrer">
+            Contact on WhatsApp
+        </a>
+
+        <a href="tel:+923331455753" class="btn">
+            Call Now
+        </a>
+
+    </section>
+
+    <footer>
+        <p>
+            © 2026 MK Web House.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed with Creativity and Passion.</p>
+    </footer>
+
+</body>
+</html>
